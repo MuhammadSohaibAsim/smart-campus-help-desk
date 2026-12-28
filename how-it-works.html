@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Client server HTTP URL DNS CSS and local storage explanation">
+<title>How It Works - Smart Campus Help Desk</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.internal-demo { background: #e6f6f5; border: 2px solid #0e7c7b; border-radius: 12px; padding: 18px; color: #173b3a; }
+.internal-demo strong { color: #0e7c7b; }
+</style>
+
+</head>
+<body id="top">
+<div class="top-strip">
+<span>Lahore Garrison University &middot; Department of Computer Science</span>
+<span>BSCS Section G &middot; Semester 7 &middot; Advanced Web Lab Project</span>
+</div>
+<header class="site-header">
+<div class="header-inner">
+<img class="logo" src="images/lgu-logo.png" alt="Lahore Garrison University logo">
+<div class="brand">
+<h1>Smart Campus Help Desk</h1>
+<p>Student support tickets, tracking, analytics and knowledge base.</p>
+</div>
+<div class="header-actions">
+<span class="user-chip" id="user-chip">Guest Student</span>
+<button class="button light" type="button" id="theme-button">Dark Mode</button>
+<a class="button" href="login.html">Login</a>
+</div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-label" for="menu-check">&#9776; Menu</label>
+<ul class="nav-links">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="new-ticket.html">New Ticket</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="knowledge.html">Knowledge Base</a></li>
+<li><a href="how-it-works.html" class="active">How It Works</a></li>
+<li><a href="team.html">Our Team</a></li>
+</ul>
+</div>
+</nav>
+<main class="page">
+
+<h2 class="page-title">How This Project Works</h2>
+<p class="lead">This page explains the technical working of the help desk and the lab concepts used inside it.</p>
+<section class="panel">
+<h2>Application Flow</h2>
+<div class="flow">
+<div class="flow-box"><strong>Student</strong>Creates a ticket</div><div class="flow-arrow">&rarr;</div>
+<div class="flow-box"><strong>JavaScript</strong>Validates and saves data</div><div class="flow-arrow">&rarr;</div>
+<div class="flow-box"><strong>Local Storage</strong>Keeps tickets in browser</div><div class="flow-arrow">&rarr;</div>
+<div class="flow-box"><strong>Dashboard</strong>Shows stats and charts</div>
+</div>
+<p>In a real university system, local storage would be replaced by a server and database. The front-end flow would remain almost the same: form data is sent to the server, saved in database, and returned as JSON.</p>
+</section>
+<section class="two-col">
+<article class="panel">
+<h2>Client and Server</h2>
+<p>The browser is the client. It sends HTTP requests to the web server. The server returns HTML, CSS, JavaScript and images with a status code such as 200 OK or 404 Not Found.</p>
+<ul>
+<li><strong>GET</strong> requests data and can carry a query string.</li>
+<li><strong>POST</strong> sends private or large data in request body.</li>
+<li><strong>DNS</strong> converts a domain name into an IP address.</li>
+<li>Ticket detail page uses query string: <code>ticket.html?id=HD-1001</code></li>
+</ul>
+<h3>Try URL Parser</h3>
+<form id="url-form">
+<label for="url-input">Complete URL</label>
+<input type="url" id="url-input" value="https://helpdesk.lgu.edu.pk:443/ticket.html?id=HD-1001#timeline" required>
+<p><button type="submit">Break This URL</button></p>
+</form>
+<div id="url-output"></div>
+</article>
+<aside class="panel">
+<h3>Developer Tools</h3>
+<ul>
+<li><strong>Elements:</strong> inspect HTML and CSS.</li>
+<li><strong>Console:</strong> check JavaScript errors.</li>
+<li><strong>Network:</strong> see requests and status codes.</li>
+<li><strong>Application:</strong> view local storage data.</li>
+<li><strong>Device Toolbar:</strong> test mobile layout.</li>
+</ul>
+<h3>Data Storage</h3>
+<p>Tickets are stored as JSON in local storage. When the page loads, JavaScript converts JSON text back into objects and builds the dashboard.</p>
+</aside>
+</section>
+<section class="panel selector-demo">
+<h2>CSS Style Locations and Selectors</h2>
+<p>The main design comes from one external stylesheet. This page also demonstrates internal and inline styles.</p>
+<div class="demo-box"><h3>External Style</h3><p>This box is styled from css/style.css.</p></div>
+<div class="internal-demo"><h3>Internal Style</h3><p>This box is styled by a <strong>style element</strong> in this page head.</p></div>
+<div class="demo-box" style="background: #fff4e8; border-color: #f2994a; color: #5c3a08;"><h3>Inline Style</h3><p>This box has a style attribute inside its HTML tag.</p></div>
+<p id="special-note">This paragraph uses an ID selector, which has higher specificity than class and element selectors.</p>
+<p>Read web standards on the <a href="https://www.w3.org/" target="_blank" rel="noopener">W3C website</a>.</p>
+</section>
+<section class="panel">
+<h2>CSS Box Model</h2>
+<p>Every element has content, padding, border and margin. Border box sizing includes padding and border inside the given width.</p>
+<div class="box-demo"><strong>Content Area</strong><br>Padding is inside the border.<br>Margin is outside the border.</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<section>
+<h2>Smart Campus Help Desk</h2>
+<p>An advanced Web Design and Development lab project by Muhammad Sohaib Asim and Abdul Moez Kashif. Students create support tickets, track status, add comments and view analytics from one responsive website.</p>
+</section>
+<section>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="tickets.html">View all tickets</a></li>
+<li><a href="new-ticket.html">Create new ticket</a></li>
+<li><a href="admin.html">Admin analytics</a></li>
+<li><a href="knowledge.html">Knowledge base</a></li>
+</ul>
+</section>
+<section>
+<h3>Project Team</h3>
+<address>
+Muhammad Sohaib Asim<br>FA-2023-BSCS-278<br><br>
+Abdul Moez Kashif<br>FA-2023-BSCS-276
+</address>
+</section>
+</div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Smart Campus Help Desk &middot; BSCS Section G &middot; Lahore Garrison University</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+<script src="js/main.js"></script>
+</body>
+</html>

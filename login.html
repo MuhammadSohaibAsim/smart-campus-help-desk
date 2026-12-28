@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Help desk demo login">
+<title>Login - Smart Campus Help Desk</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body id="top">
+<div class="top-strip">
+<span>Lahore Garrison University &middot; Department of Computer Science</span>
+<span>BSCS Section G &middot; Semester 7 &middot; Advanced Web Lab Project</span>
+</div>
+<header class="site-header">
+<div class="header-inner">
+<img class="logo" src="images/lgu-logo.png" alt="Lahore Garrison University logo">
+<div class="brand">
+<h1>Smart Campus Help Desk</h1>
+<p>Student support tickets, tracking, analytics and knowledge base.</p>
+</div>
+<div class="header-actions">
+<span class="user-chip" id="user-chip">Guest Student</span>
+<button class="button light" type="button" id="theme-button">Dark Mode</button>
+<a class="button" href="login.html">Login</a>
+</div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-label" for="menu-check">&#9776; Menu</label>
+<ul class="nav-links">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="new-ticket.html">New Ticket</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="knowledge.html">Knowledge Base</a></li>
+<li><a href="how-it-works.html">How It Works</a></li>
+<li><a href="team.html">Our Team</a></li>
+</ul>
+</div>
+</nav>
+<main class="page">
+
+<h2 class="page-title">Help Desk Login</h2>
+<p class="lead">Demo login for student and admin roles. The selected user is saved in session storage and shown in the header.</p>
+<div class="form-layout">
+<form class="panel" id="login-form" method="post" action="index.html">
+<fieldset><legend>Login Details</legend>
+<p><label for="login-name">Full Name *</label><input type="text" id="login-name" placeholder="Muhammad Sohaib Asim" required></p>
+<p><label for="login-email">University Email *</label><input type="email" id="login-email" placeholder="fa-2023-bscs-278@lgu.edu.pk" required></p>
+<p><label for="password">Password *</label><input type="password" id="password" minlength="6" placeholder="Enter password" required></p>
+<p><label for="login-role">Role *</label><select id="login-role" required><option>Student</option><option>Admin</option><option>Support Staff</option></select></p>
+<p class="choice-group"><label><input type="checkbox" id="show-password"> Show password</label><label><input type="checkbox" name="remember" value="yes"> Remember me</label></p>
+</fieldset>
+<div class="form-actions"><input type="submit" value="Login"><a class="button light" href="new-ticket.html">Create Ticket</a></div>
+<p class="message" id="login-message"></p>
+</form>
+<aside class="panel">
+<h3>Security Note</h3>
+<p>This is a front-end demo. In a real system, login data is sent with POST over HTTPS, password is checked on the server with hashing, and a secure session is created.</p>
+<p>Password must never be sent in a GET query string because URLs can be saved in browser history and server logs.</p>
+</aside>
+</div>
+
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<section>
+<h2>Smart Campus Help Desk</h2>
+<p>An advanced Web Design and Development lab project by Muhammad Sohaib Asim and Abdul Moez Kashif. Students create support tickets, track status, add comments and view analytics from one responsive website.</p>
+</section>
+<section>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="tickets.html">View all tickets</a></li>
+<li><a href="new-ticket.html">Create new ticket</a></li>
+<li><a href="admin.html">Admin analytics</a></li>
+<li><a href="knowledge.html">Knowledge base</a></li>
+</ul>
+</section>
+<section>
+<h3>Project Team</h3>
+<address>
+Muhammad Sohaib Asim<br>FA-2023-BSCS-278<br><br>
+Abdul Moez Kashif<br>FA-2023-BSCS-276
+</address>
+</section>
+</div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Smart Campus Help Desk &middot; BSCS Section G &middot; Lahore Garrison University</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+<script src="js/main.js"></script>
+</body>
+</html>

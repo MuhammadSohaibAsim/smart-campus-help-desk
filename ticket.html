@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Support ticket detail and timeline">
+<title>Ticket Detail - Smart Campus Help Desk</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body id="top">
+<div class="top-strip">
+<span>Lahore Garrison University &middot; Department of Computer Science</span>
+<span>BSCS Section G &middot; Semester 7 &middot; Advanced Web Lab Project</span>
+</div>
+<header class="site-header">
+<div class="header-inner">
+<img class="logo" src="images/lgu-logo.png" alt="Lahore Garrison University logo">
+<div class="brand">
+<h1>Smart Campus Help Desk</h1>
+<p>Student support tickets, tracking, analytics and knowledge base.</p>
+</div>
+<div class="header-actions">
+<span class="user-chip" id="user-chip">Guest Student</span>
+<button class="button light" type="button" id="theme-button">Dark Mode</button>
+<a class="button" href="login.html">Login</a>
+</div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-label" for="menu-check">&#9776; Menu</label>
+<ul class="nav-links">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="new-ticket.html">New Ticket</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="knowledge.html">Knowledge Base</a></li>
+<li><a href="how-it-works.html">How It Works</a></li>
+<li><a href="team.html">Our Team</a></li>
+</ul>
+</div>
+</nav>
+<main class="page">
+
+<h2 class="page-title" id="detail-title">Ticket Detail</h2>
+<p class="lead">Ticket ID is read from the URL query string, for example ticket.html?id=HD-1001. This shows how GET data is used in a real web application.</p>
+<div class="two-col">
+<section class="panel">
+<h2>Ticket Information</h2>
+<div id="ticket-detail"></div>
+<div class="form-actions no-print">
+<a class="button" id="edit-ticket" href="new-ticket.html">Edit Ticket</a>
+<button type="button" onclick="window.print()">Print Ticket</button>
+<a class="button light" href="tickets.html">Back to Tickets</a>
+</div>
+</section>
+<aside class="panel">
+<h3>Update Status</h3>
+<form id="status-form" class="no-print">
+<label for="detail-status">Ticket Status</label>
+<select id="detail-status"><option>Open</option><option>In Progress</option><option>Resolved</option><option>Closed</option></select>
+<p><input type="submit" value="Update Status"></p>
+</form>
+<h3>Ticket Timeline</h3>
+<ol class="timeline" id="timeline"></ol>
+<form id="comment-form" class="no-print">
+<label for="comment-text">Add Comment</label>
+<textarea id="comment-text" rows="4" maxlength="300" placeholder="Write an update for this ticket" required></textarea>
+<p><input type="submit" value="Add Comment"></p>
+</form>
+</aside>
+</div>
+
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<section>
+<h2>Smart Campus Help Desk</h2>
+<p>An advanced Web Design and Development lab project by Muhammad Sohaib Asim and Abdul Moez Kashif. Students create support tickets, track status, add comments and view analytics from one responsive website.</p>
+</section>
+<section>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="tickets.html">View all tickets</a></li>
+<li><a href="new-ticket.html">Create new ticket</a></li>
+<li><a href="admin.html">Admin analytics</a></li>
+<li><a href="knowledge.html">Knowledge base</a></li>
+</ul>
+</section>
+<section>
+<h3>Project Team</h3>
+<address>
+Muhammad Sohaib Asim<br>FA-2023-BSCS-278<br><br>
+Abdul Moez Kashif<br>FA-2023-BSCS-276
+</address>
+</section>
+</div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Smart Campus Help Desk &middot; BSCS Section G &middot; Lahore Garrison University</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+<script src="js/main.js"></script>
+</body>
+</html>

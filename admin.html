@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Help desk analytics charts and CSV export">
+<title>Admin Analytics - Smart Campus Help Desk</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body id="top">
+<div class="top-strip">
+<span>Lahore Garrison University &middot; Department of Computer Science</span>
+<span>BSCS Section G &middot; Semester 7 &middot; Advanced Web Lab Project</span>
+</div>
+<header class="site-header">
+<div class="header-inner">
+<img class="logo" src="images/lgu-logo.png" alt="Lahore Garrison University logo">
+<div class="brand">
+<h1>Smart Campus Help Desk</h1>
+<p>Student support tickets, tracking, analytics and knowledge base.</p>
+</div>
+<div class="header-actions">
+<span class="user-chip" id="user-chip">Guest Student</span>
+<button class="button light" type="button" id="theme-button">Dark Mode</button>
+<a class="button" href="login.html">Login</a>
+</div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-label" for="menu-check">&#9776; Menu</label>
+<ul class="nav-links">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="new-ticket.html">New Ticket</a></li>
+<li><a href="admin.html" class="active">Admin</a></li>
+<li><a href="knowledge.html">Knowledge Base</a></li>
+<li><a href="how-it-works.html">How It Works</a></li>
+<li><a href="team.html">Our Team</a></li>
+</ul>
+</div>
+</nav>
+<main class="page">
+
+<h2 class="page-title">Admin Analytics</h2>
+<p class="lead">Admin can see live statistics, charts and department workload. Ticket data can be exported as CSV for Excel.</p>
+<section class="stats">
+<div class="stat"><strong id="stat-total">0</strong><span>Total tickets</span></div>
+<div class="stat"><strong id="stat-open">0</strong><span>Open</span></div>
+<div class="stat"><strong id="stat-high">0</strong><span>High priority active</span></div>
+<div class="stat"><strong id="stat-resolved">0</strong><span>Resolved or closed</span></div>
+</section>
+<section class="dashboard-grid">
+<article class="panel"><h2>Category Chart</h2><canvas class="chart" id="category-chart" width="620" height="320"></canvas></article>
+<article class="panel"><h2>Status Chart</h2><canvas class="chart" id="status-chart" width="380" height="320"></canvas>
+<ul class="legend-list"><li class="legend-open">Open</li><li class="legend-progress">In Progress</li><li class="legend-resolved">Resolved</li><li class="legend-closed">Closed</li></ul></article>
+</section>
+<section class="two-col">
+<article class="panel">
+<h2>Department Workload</h2>
+<div class="table-wrap"><table><caption>Tickets by Department</caption><thead><tr><th scope="col">Department</th><th scope="col">Tickets</th></tr></thead><tbody id="department-summary"></tbody></table></div>
+</article>
+<aside class="panel">
+<h3>Admin Actions</h3>
+<p>Export all tickets for reporting or reset the demo data to original sample tickets.</p>
+<div class="form-actions">
+<button type="button" id="export-csv">Export CSV</button>
+<button type="button" class="button danger" id="reset-data">Reset Demo Data</button>
+<button type="button" class="button light" onclick="window.print()">Print Report</button>
+</div>
+<h3>Resolve Rate</h3>
+<p><strong id="resolve-rate">0% resolved</strong></p>
+<div class="progress" style="background: var(--sky);"><span id="resolve-bar" style="width: 0%"></span></div>
+</aside>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<section>
+<h2>Smart Campus Help Desk</h2>
+<p>An advanced Web Design and Development lab project by Muhammad Sohaib Asim and Abdul Moez Kashif. Students create support tickets, track status, add comments and view analytics from one responsive website.</p>
+</section>
+<section>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="tickets.html">View all tickets</a></li>
+<li><a href="new-ticket.html">Create new ticket</a></li>
+<li><a href="admin.html">Admin analytics</a></li>
+<li><a href="knowledge.html">Knowledge base</a></li>
+</ul>
+</section>
+<section>
+<h3>Project Team</h3>
+<address>
+Muhammad Sohaib Asim<br>FA-2023-BSCS-278<br><br>
+Abdul Moez Kashif<br>FA-2023-BSCS-276
+</address>
+</section>
+</div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Smart Campus Help Desk &middot; BSCS Section G &middot; Lahore Garrison University</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+<script src="js/main.js"></script>
+</body>
+</html>

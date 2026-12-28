@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Search common student problems and solutions">
+<title>Knowledge Base - Smart Campus Help Desk</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body id="top">
+<div class="top-strip">
+<span>Lahore Garrison University &middot; Department of Computer Science</span>
+<span>BSCS Section G &middot; Semester 7 &middot; Advanced Web Lab Project</span>
+</div>
+<header class="site-header">
+<div class="header-inner">
+<img class="logo" src="images/lgu-logo.png" alt="Lahore Garrison University logo">
+<div class="brand">
+<h1>Smart Campus Help Desk</h1>
+<p>Student support tickets, tracking, analytics and knowledge base.</p>
+</div>
+<div class="header-actions">
+<span class="user-chip" id="user-chip">Guest Student</span>
+<button class="button light" type="button" id="theme-button">Dark Mode</button>
+<a class="button" href="login.html">Login</a>
+</div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<div class="nav-inner">
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-label" for="menu-check">&#9776; Menu</label>
+<ul class="nav-links">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="new-ticket.html">New Ticket</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="knowledge.html" class="active">Knowledge Base</a></li>
+<li><a href="how-it-works.html">How It Works</a></li>
+<li><a href="team.html">Our Team</a></li>
+</ul>
+</div>
+</nav>
+<main class="page">
+
+<h2 class="page-title">Knowledge Base</h2>
+<p class="lead">Search common problems and read quick solutions before creating a ticket. Accordion sections use HTML details and summary elements.</p>
+<section class="toolbar">
+<div class="field"><label for="faq-search">Search help articles</label><input type="search" id="faq-search" placeholder="Wi-Fi, projector, library, fee, login"></div>
+<a class="button" href="new-ticket.html">Still Need Help?</a>
+</section>
+<details class="faq" open><summary>Wi-Fi is connected but internet is not working</summary><p>Turn Wi-Fi off and on, forget the network and connect again. If many students face the same issue, create a Network ticket with lab number and time.</p></details>
+<details class="faq"><summary>Projector display is blurry</summary><p>Check the HDMI cable and projector focus ring. Do not change advanced settings. Create a Hardware ticket if the problem remains.</p></details>
+<details class="faq"><summary>Google Classroom code is not working</summary><p>Confirm that you are signed in with your university email, not personal Gmail. Copy the code again without spaces.</p></details>
+<details class="faq"><summary>Library book still shows issued after return</summary><p>Keep the return receipt and create a Library ticket with book name, issue date and return date.</p></details>
+<details class="faq"><summary>Fee challan is not showing in portal</summary><p>Refresh the portal and check the correct semester. If challan is still missing, create an Accounts ticket before the due date.</p></details>
+<details class="faq"><summary>Lab computer does not start</summary><p>Check power cable and monitor light. Note the computer number and create a Hardware ticket. Do not open the computer case.</p></details>
+<details class="faq"><summary>How do I track my ticket?</summary><p>Open the Tickets page, search your ticket ID or roll number, then click View to see status and timeline.</p></details>
+
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<section>
+<h2>Smart Campus Help Desk</h2>
+<p>An advanced Web Design and Development lab project by Muhammad Sohaib Asim and Abdul Moez Kashif. Students create support tickets, track status, add comments and view analytics from one responsive website.</p>
+</section>
+<section>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="tickets.html">View all tickets</a></li>
+<li><a href="new-ticket.html">Create new ticket</a></li>
+<li><a href="admin.html">Admin analytics</a></li>
+<li><a href="knowledge.html">Knowledge base</a></li>
+</ul>
+</section>
+<section>
+<h3>Project Team</h3>
+<address>
+Muhammad Sohaib Asim<br>FA-2023-BSCS-278<br><br>
+Abdul Moez Kashif<br>FA-2023-BSCS-276
+</address>
+</section>
+</div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Smart Campus Help Desk &middot; BSCS Section G &middot; Lahore Garrison University</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+<script src="js/main.js"></script>
+</body>
+</html>
